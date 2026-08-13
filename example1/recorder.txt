@@ -1,0 +1,6 @@
+Test: Energy 1e-07
+newton full iteration 659
+intial newton full iteration 910
+EPD 15% 289
+EPD 10% 725？
+EPD 0%   2110?
